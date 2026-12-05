@@ -169,7 +169,7 @@ Each invoice type has its own CSV format. Download the sample files from the app
 | **ARC** | `date`, `Particulars`, `invoice_no`, `PLANT`, `CGST`, `SGST`, `IGST`, `Total Amount` |
 | **V-Trans** | `date`, `Particulars`, `Voucher_no`, `PLANT`, `invoice_no`, `Total Amount` |
 | **HMC** | `date`, `Particulars`, `Voucher_no`, `PLANT`, `Ocean Freight Charges`, `Carrier Local Charges` |
-| **EXSIM** | `date`, `Voucher_no`, `PLANT`, `Ocean Freight Charges`, `Carrier Local Charges`, `Wowtruck Handling Charges 25 Per Container`, `Total Amount` |
+| **EXSIM** | `date`, `Voucher_no`, `PLANT`, `Ocean Freight Charges`, `Carrier Local Charges`, `Wowtruck Handling Charges 55 Per Container`, `Total Amount` |
 
 ---
 
